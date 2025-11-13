@@ -55,7 +55,6 @@ export function CartProvider({ children }) {
   );
 }
 
-
 export function useCart() {
   const ctx = useContext(CartContext);
   if (!ctx) throw new Error('useCart must be used within a CartProvider');
@@ -87,7 +86,7 @@ export default function AddToCartButton({ meal }) {
       </button>
 
       {message && (
-        <div className="relative mt-4  mb-2 left-1/2 -translate-x-1/2 bg-black text-yellow-400 text-sm px-3 py-1 rounded-md shadow-lg animate-fade">
+        <div className="relative mt-4 mb-2 left-1/2 -translate-x-1/2 bg-black text-yellow-400 text-sm px-3 py-1 rounded-md shadow-lg animate-fade">
           {message}
         </div>
       )}
